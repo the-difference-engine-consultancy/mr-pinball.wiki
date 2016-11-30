@@ -1,6 +1,4 @@
-————————————————————————————————————————
-Getting Started
-————————————————————————————————————————
+## **Getting Started**
 
 Download/Install Unity 5 Engine https://store.unity.com/?_ga=1.214416798.86343493.1464050365 free version for development
 
@@ -18,9 +16,7 @@ Click on the target manager tab.
 -click add target to add target image for tracking.
 -click download database and select unity.
 
-————————————————————————————————————————
-Using Unity
-————————————————————————————————————————
+## **Using Unity**
 
 The Unity Editor is broken up into a few main windows.
 
@@ -31,9 +27,7 @@ The Unity Editor is broken up into a few main windows.
 -Inspector - Allows for you to modify game objects by adding components.
 -Console - Shows the errors and other data.
 
-————————————————————————————————————————
-Using Unity and Vuforia
-————————————————————————————————————————
+## **Using Unity and Vuforia**
 
 Create a new project in Unity
 -Execute the Vuforia SDK for Unity

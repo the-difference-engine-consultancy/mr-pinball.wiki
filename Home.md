@@ -1,3 +1,14 @@
+**Setup**
+
++ Download/Install Unity 5 Engine https://store.unity.com/?_ga=1.214416798.86343493.1464050365 free version for development  
+
++ Download Vuforia SDK for Unity at https://developer.vuforia.com/downloads/sdk  
+
++ In the Vuforia Developer Portal click on the develop tab.  
+
++ Click Add License Key -set as development for now. -Copy the license key.  
+
++ Click on the target manager tab. -add a database -select the database created. -click add target to add target image for tracking. -click download database and select unity.  
 
 **With Vuforia Unity Package installed and Image Database Imported.**
 

@@ -23,3 +23,8 @@ Main Scene:
 + Select ImageTarget from the hierarchy  
 + In the Inspector tab of ImageTarget  
 + go to Image Target Behaviour (Script) set the database and set the image.  
+
+**Creating the pinball game.**
+
+3) Build out the walls using cubes.
++ When all the walls are in place remove the mesh renderer.

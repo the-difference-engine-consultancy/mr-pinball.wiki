@@ -1,4 +1,4 @@
-**Setup**
+### Setup
 
 + Download/Install Unity 5 Engine https://store.unity.com/?_ga=1.214416798.86343493.1464050365 free version for development  
 
@@ -16,9 +16,9 @@
 -click add target to add target image for tracking.  
 -click download database and select unity.  
 
-**With Vuforia Unity Package installed and Image Database Imported.**
+## With Vuforia Unity Package installed and Image Database Imported.
 
-Main Scene:  
+### Main Scene:  
 1) Main Camera in Unity is replaced with the ARCamera from "/Assets/Vuforia/Prefabs"  
 + Select the ARCamera from the hierarchy.  
 + In the Inspector tab of ARCamera  
@@ -30,68 +30,68 @@ Main Scene:
 + In the Inspector tab of ImageTarget  
 -go to Image Target Behaviour (Script) set the database and set the image.   
 
-**----------Game Objects Start----------**  
-1)Wall (Cube)  
+## ----------Game Objects Start----------  
+1) Wall (Cube)  
 + Box Collider 2D with bounce material  
 + Rigid Body 2D with bounce material  
 + Remove mesh renderer
 
-2)Bumper (Sphere)  
+2) Bumper (Sphere)  
 + Circle Collider 2D with bounce material
 + Rigid Body 2D with bounce material  
 + Remove mesh renderer
 + Audio Source
 + Bumper Controller Script
 
-3)Left/Right Flipper  
+3) Left/Right Flipper  
 + Rigid Body 2D
 + Box Collider 2D with Bounce material
 + Hinge Joint 2D - uses motor and angle limits
 
-5)Boundary (Cube)  
+5) Boundary (Cube)  
 + Rigid Body 2D, isTrigger is checked  
 + Boundary Script  
 + Remove mesh renderer
 
-6)Spawn (Game Object - no components)  
+6) Spawn (Game Object - no components)  
 + Just used as a point reference for the ball to spawn  
 
-7)Game Controller  
+7) Game Controller  
 + Game Controller Script
 
-**------------Game Objects End------------**
+## ------------Game Objects End------------
 
-**--------------Scripts Start--------------**  
-1)Boundary Script  
+## --------------Scripts Start--------------  
+1) Boundary Script  
 + Destroys any game object that touches the object it is attached to.  
 
-2)BumperController Script  
+2) BumperController Script  
 + Takes in the GameController  
 + Takes in Audio clip  
 + Triggers Audio clip on collision  
 + Triggers AddScore on collision  
 
-3)GetScores Script  
+3) GetScores Script  
 + Does JSON request to get scores from server  
 
-4)Exit Script  
+4) Exit Script  
 + Exits the app  
 
-5)ButtonUI Script  
+5) ButtonUI Script  
 + Hides/Shows UI buttons if tracking image is found  
 + Attach to ImageTarget object  
 
-6)SceneTransition Script  
+6) SceneTransition Script  
 + Changes scene to specified scene
 
-7)WWWLeaderboard Script  
+7) WWWLeaderboard Script  
 + Does a post of score to server
 
-8)Game Controller Script  
+8) Game Controller Script  
 + Contains the score tracking  
 + Contains lives tracking
 + Contains flipper movement  
 
-**--------------Scripts End--------------**  
+## --------------Scripts End--------------  
 
-**Create the pinball game on top of the image using GameObjects and Scripts**  
+## Create the pinball game on top of the image using GameObjects and Scripts  

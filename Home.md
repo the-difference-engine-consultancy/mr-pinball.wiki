@@ -28,7 +28,19 @@
 2) ImageTarget prefab from "/Assets/Vuforia/Prefabs" is placed into the scene.  
 + Select ImageTarget from the hierarchy  
 + In the Inspector tab of ImageTarget  
--go to Image Target Behaviour (Script) set the database and set the image.   
+-go to Image Target Behaviour (Script) set the database and set the image. 
+
+### UploadScores Scene  
+1) Setup canvas with an input field  
+
+2) Create LeaderboardController - (New GameObject)  
++ Attach WWWLeaderBoard Script and set input field  
+
+### Restart Scene  
+1) Setup canvas with text field and buttons  
+
+2) Create ScoresController - (New GameObject)  
++ Attach GetScores script and set the text field
 
 ## ----------Game Objects Start----------  
 1) Wall (Cube)  

@@ -16,4 +16,4 @@ Add this IEnumerator in your script:
         public void Submit(){
 		username = input.text;
 		StartCoroutine (postScore ());
-	}
+        }
